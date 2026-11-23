@@ -1,9 +1,9 @@
 {
   "offset": 6,
-  "animals": 5,
-  "divers": 3,
-  "landscapes": 9,
-  "nature": 25,
-  "night_sky": 0,
-  "sunsets": 5
+  "animals": 10,
+  "divers": 2,
+  "landscapes": 1,
+  "nature": 2,
+  "night_sky": 5,
+  "sunsets": 0
 }
